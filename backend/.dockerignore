@@ -1,0 +1,15 @@
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+data
+tests
+*.egg-info
+.env
+.pytest-tmp
+.pytest-stage5-*
+*.db
+*.db-*
+
+.pytest-stage6-*
+.pytest-stage*

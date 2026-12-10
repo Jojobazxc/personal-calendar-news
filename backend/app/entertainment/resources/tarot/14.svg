@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M39 91h43l-6 31H45zM98 162h43l-6 31h-31zM48 91l-4-22m30 22 4-22M107 162l-4-22m30 22 4-22M67 126c0 29 47-1 47 31"/><path d="M80 65l10-17 10 17M46 216h89M43 197l9-5 8 5"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">XIV</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M90 213V77m0 29L62 85m28 43 31-26m-31 47-38-20m38 42 33-20M48 213h84"/><path d="M72 65c-17-7-17-21 0-25 17 4 17 18 0 25zM126 184c-17-7-17-21 0-25 17 4 17 18 0 25z"/><circle cx="43" cy="177" r="8"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">XIII</text>
+</svg>

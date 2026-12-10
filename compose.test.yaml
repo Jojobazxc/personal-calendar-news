@@ -1,0 +1,19 @@
+# Isolated QA environment. Always use with -p journal-qa and -f compose.yaml.
+services:
+  backend:
+    environment:
+      ALLOWED_ORIGINS: '["http://localhost:18080","http://127.0.0.1:18080"]'
+      PROFILE_RATE_LIMIT: 100
+      COOKIE_SECURE: "false"
+      TRUSTED_PROXY_NETWORKS: '["172.30.18.3/32"]'
+  frontend:
+    ports: !override
+      - "127.0.0.1:18080:80"
+    networks:
+      journal:
+        ipv4_address: 172.30.18.3
+networks:
+  journal:
+    ipam:
+      config: !override
+        - subnet: 172.30.18.0/24

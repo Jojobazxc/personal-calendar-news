@@ -1,0 +1,19 @@
+# Separate empty database and network for final acceptance; never uses existing volumes.
+services:
+  backend:
+    environment:
+      ALLOWED_ORIGINS: '["http://localhost:28080","http://127.0.0.1:28080"]'
+      PROFILE_RATE_LIMIT: 100
+      COOKIE_SECURE: "false"
+      TRUSTED_PROXY_NETWORKS: '["172.30.19.3/32"]'
+  frontend:
+    ports: !override
+      - "127.0.0.1:28080:80"
+    networks:
+      journal:
+        ipv4_address: 172.30.19.3
+networks:
+  journal:
+    ipam:
+      config: !override
+        - subnet: 172.30.19.0/24

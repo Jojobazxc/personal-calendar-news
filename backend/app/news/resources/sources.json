@@ -1,0 +1,146 @@
+[
+  {
+    "id": "technology-opennet",
+    "name": "OpenNET",
+    "feed_url": "https://www.opennet.ru/opennews/opennews_all_utf.rss",
+    "category_id": "technology",
+    "active": true,
+    "discovery_url": "https://www.opennet.ru/"
+  },
+  {
+    "id": "technology-3dnews",
+    "name": "3DNews",
+    "feed_url": "https://3dnews.ru/news/rss/",
+    "category_id": "technology",
+    "active": true,
+    "discovery_url": "https://3dnews.ru/subscribe/"
+  },
+  {
+    "id": "cars-autonews",
+    "name": "Autonews (РБК)",
+    "feed_url": "https://rssexport.rbc.ru/autonews/news/30/full.rss",
+    "category_id": "cars",
+    "active": true,
+    "discovery_url": "https://www.autonews.ru/"
+  },
+  {
+    "id": "cars-gazeta",
+    "name": "Газета.Ru",
+    "feed_url": "https://www.gazeta.ru/export/rss/auto.xml",
+    "category_id": "cars",
+    "active": true,
+    "discovery_url": "https://www.gazeta.ru/export_news.shtml"
+  },
+  {
+    "id": "science-nplus1",
+    "name": "N + 1",
+    "feed_url": "https://nplus1.ru/rss",
+    "category_id": "science",
+    "active": true,
+    "discovery_url": "https://nplus1.ru/about"
+  },
+  {
+    "id": "science-mk",
+    "name": "МК",
+    "feed_url": "https://www.mk.ru/rss/science/index.xml",
+    "category_id": "science",
+    "active": true,
+    "discovery_url": "https://www.mk.ru/rss/"
+  },
+  {
+    "id": "sports-mk",
+    "name": "МК",
+    "feed_url": "https://www.mk.ru/rss/sport/index.xml",
+    "category_id": "sports",
+    "active": true,
+    "discovery_url": "https://www.mk.ru/rss/"
+  },
+  {
+    "id": "sports-sportexpress-basketball",
+    "name": "Спорт-Экспресс",
+    "feed_url": "https://www.sport-express.ru/services/materials/news/basketball/se/",
+    "category_id": "sports",
+    "active": true,
+    "discovery_url": "https://www.sport-express.ru/company/rss/"
+  },
+  {
+    "id": "economy-kommersant",
+    "name": "Коммерсантъ",
+    "feed_url": "https://www.kommersant.ru/rss/section-economics.xml",
+    "category_id": "economy",
+    "active": true,
+    "discovery_url": "https://www.kommersant.ru/rss"
+  },
+  {
+    "id": "economy-mk",
+    "name": "МК",
+    "feed_url": "https://www.mk.ru/rss/economics/index.xml",
+    "category_id": "economy",
+    "active": true,
+    "discovery_url": "https://www.mk.ru/rss/"
+  },
+  {
+    "id": "culture-kommersant",
+    "name": "Коммерсантъ",
+    "feed_url": "https://www.kommersant.ru/rss/section-culture.xml",
+    "category_id": "culture",
+    "active": true,
+    "discovery_url": "https://www.kommersant.ru/rss"
+  },
+  {
+    "id": "culture-mk",
+    "name": "МК",
+    "feed_url": "https://www.mk.ru/rss/culture/index.xml",
+    "category_id": "culture",
+    "active": true,
+    "discovery_url": "https://www.mk.ru/rss/"
+  },
+  {
+    "id": "travel-trn",
+    "name": "Туристические новости",
+    "feed_url": "https://www.trn-news.ru/twfeed",
+    "category_id": "travel",
+    "active": true,
+    "discovery_url": "https://www.trn-news.ru/informer-and-rss"
+  },
+  {
+    "id": "travel-tourdom",
+    "name": "ТурДом",
+    "feed_url": "https://www.tourdom.ru/rss/",
+    "category_id": "travel",
+    "active": true,
+    "discovery_url": "https://www.tourdom.ru/"
+  },
+  {
+    "id": "society-kommersant",
+    "name": "Коммерсантъ",
+    "feed_url": "https://www.kommersant.ru/rss/section-society.xml",
+    "category_id": "society",
+    "active": true,
+    "discovery_url": "https://www.kommersant.ru/rss"
+  },
+  {
+    "id": "society-mk",
+    "name": "МК",
+    "feed_url": "https://www.mk.ru/rss/social/index.xml",
+    "category_id": "society",
+    "active": true,
+    "discovery_url": "https://www.mk.ru/rss/"
+  },
+  {
+    "id": "health-medvestnik",
+    "name": "Медвестник",
+    "feed_url": "https://medvestnik.ru/rss/news.xml",
+    "category_id": "health",
+    "active": true,
+    "discovery_url": "https://medvestnik.ru/"
+  },
+  {
+    "id": "health-medportal",
+    "name": "Медпортал",
+    "feed_url": "https://medportal.ru/mednovosti.rss",
+    "category_id": "health",
+    "active": true,
+    "discovery_url": "https://medportal.ru/about/copyright/"
+  }
+]

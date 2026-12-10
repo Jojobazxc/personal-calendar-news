@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M63 211l6-99h46l6 99M64 112V94h17v12h18V94h17v18M78 138h25m-27 25h30m-32 25h35M49 211h85M94 49l-16 35h20l-15 30"/><path d="M43 115l-10 21m105-33 10 21m-10 49 11 13"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">XVI</text>
+</svg>

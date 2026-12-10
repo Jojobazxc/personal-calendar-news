@@ -1,0 +1,6 @@
+Original geometric tarot illustrations and ornamentation created for this project.
+No third-party images, fonts, tracing or downloaded artwork are embedded.
+To the extent possible under law, the project authors dedicate these SVG illustrations
+to the public domain under CC0 1.0 Universal. They may be used, modified and redistributed.
+The deck's traditional names and numbering are descriptive; the written interpretations
+and the illustrations were prepared specifically for this application.

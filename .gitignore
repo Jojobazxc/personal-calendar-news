@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.jsonl
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/
+.npm-cache/
+*.tsbuildinfo
+.pytest-tmp/
+.pytest-stage5-*/
+.playwright-mcp/
+
+.pytest-stage6-*/
+.pytest-stage*/
+/artifacts/
+/.delivery-check/
+/AGENTS.md
+/.agents/
+/.codex/
+/*.pdf
+/docs/ai-history/Ссылка на чат с ChatGPT.txt
+/СНАЧАЛА_ПРОЧИТАЙТЕ.md (2).pdf
+/01_ЛИЧНЫЙ_КАЛЕНДАРЬ.md (1).pdf

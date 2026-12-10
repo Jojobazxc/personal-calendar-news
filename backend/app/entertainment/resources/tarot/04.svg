@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M45 206V112h90v94M40 112V89h15v12h15V89h15v12h15V89h15v12h15V89h15v23M73 206v-38a17 17 0 0 1 34 0v38M58 125v18m64-18v18"/><path d="M73 64l7-16 10 10 10-10 7 16z"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">IV</text>
+</svg>

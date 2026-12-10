@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M90 195v-67m0 45c-37 2-38-26-38-26s34-5 38 26m0 6c35 1 39-27 39-27s-34-3-39 27"/><circle cx="90" cy="101" r="15"/><circle cx="90" cy="76" r="13"/><circle cx="65" cy="101" r="13"/><circle cx="115" cy="101" r="13"/><circle cx="90" cy="126" r="13"/><path d="M56 205h68"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">III</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M46 154h88l-9 35H55zM60 154l8-31h44l8 31M69 123V96h42v27M90 96V58m-10 10 10-10 10 10"/><circle cx="64" cy="199" r="12"/><circle cx="116" cy="199" r="12"/><path d="M64 191v16m-8-8h16m44-8v16m-8-8h16"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">VII</text>
+</svg>

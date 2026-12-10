@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M47 184h86M58 184v28m64-28v28M91 98v62M81 110l10-12 17 12M78 122l-22 25m47-25 20 25"/><circle cx="91" cy="82" r="12"/><path d="M50 62c0-15 20-15 40 0s40 15 40 0-20-15-40 0-40 15-40 0z"/><path d="M72 166h36m-18-9v18"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">I</text>
+</svg>

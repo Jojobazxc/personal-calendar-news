@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 280">
+<rect width="180" height="280" rx="10" fill="#fffcf6"/>
+<g fill="none" stroke="#b14d22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="164" height="264" rx="7"/><rect x="15" y="15" width="150" height="250" rx="4"/>
+<path d="M62 93l-9-29 25 16m24 0 25-16-9 29M90 88l30 35-30 35-30-35zM76 119l-8 3m36-3 8 3M80 143h20M62 180c-28-18-37 21-9 23 14 0 14-18 0-18m65-5c28-18 37 21 9 23-14 0-14-18 0-18M62 180l17-19m39 19-17-19"/>
+<path d="M43 244h32m30 0h32M90 237l7 7-7 7-7-7z"/>
+</g><text x="90" y="37" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#b14d22">XV</text>
+</svg>
